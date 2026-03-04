@@ -74,3 +74,6 @@ displayStudentInfo(stu)
     .catch(error => {
         console.error("Error displaying student information:", error);
     });
+
+
+    ////helllo every one
